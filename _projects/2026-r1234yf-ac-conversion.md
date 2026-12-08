@@ -7,8 +7,6 @@ technologies:
   - Property tables
   - Python
 featured: true
-image: /assets/images/r1234yf-cycle.png
-imagealt: Pressure-enthalpy diagram of the R-1234yf refrigeration cycle between 3.73 and 13.02 bar, drawn inside the saturation dome
 ---
 
 Vapor-compression cycle analysis of an automobile air-conditioning conversion from R-134a to R-1234yf at a fixed cooling capacity of Q̇<sub>e</sub> = 6.50 kW, evaporator saturation temperature T<sub>evap</sub> = 5 °C, condenser saturation temperature T<sub>cond</sub> = 50 °C, and compressor isentropic efficiency η<sub>c</sub> = 0.75.
