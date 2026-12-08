@@ -7,11 +7,11 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+title                    : Portfolio
+name                     : Ananya
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+description   Mechanical and Aerospace Engineering student at Cornell University           : "Mechanical engineering student at Cornell interested in thermodynamics and energy systems."
 
 # Theme and Style
 theme: jekyll-theme-minimal
