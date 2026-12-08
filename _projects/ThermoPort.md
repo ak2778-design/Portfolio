@@ -17,9 +17,7 @@ From the R-1234yf saturation property table (with the 5 °C row interpolated fro
 
 * **Evaporator / State 1 & State 4 absolute pressure (at 5 °C):** P<sub>1</sub> = P<sub>4</sub> = P<sub>sat</sub>(5 °C) = **3.731 bar abs**
 * **Condenser / State 2s, State 2 & State 3 absolute pressure (at 50 °C):** P<sub>2</sub> = P<sub>3</sub> = P<sub>sat</sub>(50 °C) = **13.023 bar abs**
-* **Pressure ratio (using absolute pressures):**
-
-  PR = P<sub>2</sub> / P<sub>1</sub> = 13.023 bar abs / 3.731 bar abs = **3.49**
+* **Pressure ratio (using absolute pressures):** PR = P<sub>2</sub> / P<sub>1</sub> = 13.023 bar abs / 3.731 bar abs = **3.49**
 
 ## 2. R-1234yf State Table
 
@@ -27,15 +25,9 @@ From the R-1234yf saturation property table (with the 5 °C row interpolated fro
 
 * **State 1 (saturated vapor at 5 °C, 3.731 bar abs):** Interpolated at T = 5 °C to give h<sub>1</sub> = h<sub>g</sub> = **366.52 kJ/kg**, s<sub>1</sub> = s<sub>g</sub> = **1.5987 kJ/(kg·K)**, and v<sub>1</sub> = v<sub>g</sub> = **0.04824 m³/kg** (with h<sub>f,5°C</sub> = 206.51 kJ/kg).
 * **State 2s (isentropic compressor outlet at 13.023 bar abs, s<sub>2s</sub> = s<sub>1</sub>):** Because s<sub>1</sub> = 1.5987 kJ/(kg·K) is below the saturated vapor entropy s<sub>g,50°C</sub> = 1.6092 kJ/(kg·K), State 2s lies inside the two-phase dome at 50 °C. Interpolating/reading two-phase quality and enthalpy at 50 °C gives x<sub>2s</sub> = 0.972 and h<sub>2s</sub> = **388.59 kJ/kg** (below h<sub>g,50°C</sub> = 391.98 kJ/kg).
-* **State 2 (actual compressor outlet at 13.023 bar abs, η<sub>c</sub> = 0.75):**
-
-  h<sub>2</sub> = h<sub>1</sub> + (h<sub>2s</sub> − h<sub>1</sub>) / η<sub>c</sub> = 366.52 + (388.59 − 366.52) / 0.75 = **395.95 kJ/kg**
-
-  Since h<sub>2</sub> > h<sub>g,50°C</sub>, the discharge is slightly superheated at T<sub>2</sub> ≈ **51 °C** (interpolated in the superheated table at ~13 bar).
+* **State 2 (actual compressor outlet at 13.023 bar abs, η<sub>c</sub> = 0.75):** h<sub>2</sub> = h<sub>1</sub> + (h<sub>2s</sub> − h<sub>1</sub>) / η<sub>c</sub> = 366.52 + (388.59 − 366.52) / 0.75 = **395.95 kJ/kg**. Since h<sub>2</sub> > h<sub>g,50°C</sub>, the discharge is slightly superheated at T<sub>2</sub> ≈ **51 °C** (interpolated in the superheated table at ~13 bar).
 * **State 3 (saturated liquid condenser outlet at 50 °C, 13.023 bar abs):** From the saturation table at 50 °C, h<sub>3</sub> = h<sub>f</sub> = **269.85 kJ/kg** and s<sub>3</sub> = s<sub>f</sub> = **1.2312 kJ/(kg·K)**.
-* **State 4 (isenthalpic expansion valve outlet at 3.731 bar abs, 5 °C):** h<sub>4</sub> = h<sub>3</sub> = **269.85 kJ/kg**. Two-phase quality at 5 °C:
-
-  x<sub>4</sub> = (h<sub>4</sub> − h<sub>f,5°C</sub>) / (h<sub>g,5°C</sub> − h<sub>f,5°C</sub>) = (269.85 − 206.51) / (366.52 − 206.51) = **0.396**
+* **State 4 (isenthalpic expansion valve outlet at 3.731 bar abs, 5 °C):** h<sub>4</sub> = h<sub>3</sub> = **269.85 kJ/kg**. Two-phase quality at 5 °C: x<sub>4</sub> = (h<sub>4</sub> − h<sub>f,5°C</sub>) / (h<sub>g,5°C</sub> − h<sub>f,5°C</sub>) = (269.85 − 206.51) / (366.52 − 206.51) = **0.396**.
 
 | State | Phase / Description | P (bar abs) | T (°C) | h (kJ/kg) | s (kJ/(kg·K)) | v (m³/kg) |
 |---|---|---|---|---|---|---|
@@ -49,29 +41,12 @@ From the R-1234yf saturation property table (with the 5 °C row interpolated fro
 
 For Q̇<sub>e</sub> = 6.50 kW and η<sub>c</sub> = 0.75:
 
-* **Refrigeration effect:**
-
-  q<sub>e</sub> = h<sub>1</sub> − h<sub>4</sub> = 366.52 − 269.85 = **96.67 kJ/kg**
-
-* **Mass flow rate:**
-
-  ṁ = Q̇<sub>e</sub> / q<sub>e</sub> = 6.50 kW / 96.67 kJ/kg = **0.06724 kg/s**
-
-* **Compressor power:**
-
-  Ẇ<sub>c</sub> = ṁ(h<sub>2</sub> − h<sub>1</sub>) = 0.067239 kg/s × (395.947 − 366.52) kJ/kg = **1.98 kW**
-
-* **Coefficient of performance (COP):**
-
-  COP = Q̇<sub>e</sub> / Ẇ<sub>c</sub> = 6.50 kW / 1.9786 kW = **3.29**
-
-* **Condenser heat rejection:**
-
-  Q̇<sub>c</sub> = Q̇<sub>e</sub> + Ẇ<sub>c</sub> = 6.50 kW + 1.9786 kW = **8.48 kW**
-
-* **Compressor inlet volume flow rate:**
-
-  V̇<sub>1</sub> = ṁv<sub>1</sub> = 0.067239 kg/s × 0.04824 m³/kg × 3600 s/h = **11.68 m³/h**
+* **Refrigeration effect:** q<sub>e</sub> = h<sub>1</sub> − h<sub>4</sub> = 366.52 − 269.85 = **96.67 kJ/kg**
+* **Mass flow rate:** ṁ = Q̇<sub>e</sub> / q<sub>e</sub> = 6.50 kW / 96.67 kJ/kg = **0.06724 kg/s**
+* **Compressor power:** Ẇ<sub>c</sub> = ṁ(h<sub>2</sub> − h<sub>1</sub>) = 0.067239 kg/s × (395.947 − 366.52) kJ/kg = **1.98 kW**
+* **Coefficient of performance (COP):** COP = Q̇<sub>e</sub> / Ẇ<sub>c</sub> = 6.50 kW / 1.9786 kW = **3.29**
+* **Condenser heat rejection:** Q̇<sub>c</sub> = Q̇<sub>e</sub> + Ẇ<sub>c</sub> = 6.50 kW + 1.9786 kW = **8.48 kW**
+* **Compressor inlet volume flow rate:** V̇<sub>1</sub> = ṁv<sub>1</sub> = 0.067239 kg/s × 0.04824 m³/kg × 3600 s/h = **11.68 m³/h**
 
 ## 4. R-134a and R-1234yf Comparison Table
 
