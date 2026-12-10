@@ -27,8 +27,7 @@ This is the design of a 12.0 m span, 2.0 m high, 6-panel truss pedestrian bridge
 
 ## Complete member-force analysis
 
-![Member Force Analysis 1](../assets/images/MemberForceAnalysis1.png)
-
+![Member Force Analysis 1](/Portfolio/assets/images/MemberForceAnalysis1.png)
 ![Member Force Analysis 2](../assets/images/MemberForceAnalysis2.png)
 
 ![Member Force Analysis 12](../assets/images/MemberForceAnalysis12png.png)
