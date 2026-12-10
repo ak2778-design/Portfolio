@@ -1,3 +1,8 @@
+---
+title: "Truss Bridge Structural Design"
+excerpt: "12 m truss pedestrian bridge in  steel (140 kg, FS = 2.04)"
+featured: true
+---
 ## Executive Summary
 
 This is the design of a 12.0 m span, 2.0 m high, 6-panel truss pedestrian bridge built from two parallel trusses spaced 2.0 m apart using structural steel round hollow tubes ($25\times2$, $35\times2$, $40\times2$, and $45\times2\text{ mm}$). Under the 30 kN distributed pedestrian load (15 kN per truss) plus member self-weight (0.687 kN per truss), the bridge has a total structural mass of 140.0 kg (70.0 kg per truss), and it has a minimum factor of safety of 2.04 against buckling in compression members B2-B3 and B4-B5. It also limits midspan vertical deflection at joint A4 to 6.64 mm.
