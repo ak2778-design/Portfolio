@@ -47,3 +47,8 @@ This is the design of a 12.0 m span, 2.0 m high, 6-panel truss pedestrian bridge
 
 * **Single truss mass ($m = \rho A L$, $\rho = 7850\text{ kg/m}^3$):** **70.0 kg** (weight $= 0.687\text{ kN}$)
 * **Total bridge mass (two parallel trusses):** **140.0 kg** (excluding deck, bracing, and connection hardware)
+
+### Engineering recommendations
+
+* Add lateral cross-bracing along the top chord to prevent out-of-plane buckling.
+* Design real joints and include deck and railing weights plus pedestrian vibration checks.
