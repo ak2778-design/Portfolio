@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "Truss Bridge Structural Design"
-description: "12 m Warren truss pedestrian bridge in A36 steel (140 kg, FS = 2.04)"
+description: "12 m truss pedestrian bridge in  steel (140 kg, FS = 2.04)"
 featured: true
 ---
 
