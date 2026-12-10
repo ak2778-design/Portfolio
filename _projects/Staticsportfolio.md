@@ -22,21 +22,19 @@
 ![Member Force Analysis 12](../assets/images/MemberForceAnalysis12png.png)
 
 ---
-
 ## Material and cross-section selection justification with stress analysis
 
-![Material and Cross Section 1](../assets/images/Material and cross section.png)
+![Material and Cross Section 1](<../assets/images/Material and cross section.png>)
 
-![Material and Cross Section 2](../assets/images/Material and cross section2.png)
+![Material and Cross Section 2](<../assets/images/Material and cross section2.png>)
 
-![Material and Cross Section 3](../assets/images/Material and cross section3.png)
+![Material and Cross Section 3](<../assets/images/Material and cross section3.png>)
 
 ---
 
 ## Vertical deflection calculation
 
-![Vertical Deflection](../assets/images/Vertical Deflection.png)
-
+![Vertical Deflection](<../assets/images/Vertical Deflection.png>)
 ---
 
 ## Total structural mass calculation
