@@ -1,4 +1,5 @@
 ---
+layout: project
 title: "Truss Bridge Structural Design"
 excerpt: "12 m truss pedestrian bridge in  steel (140 kg, FS = 2.04)"
 featured: true
