@@ -12,40 +12,40 @@ This is the design of a 12.0 m span, 2.0 m high, 6-panel truss pedestrian bridge
 
 ## Initial Sketch
 
-![Initial Sketch](../assets/images/initial_sketch.png)
+![Initial Sketch](/Portfolio/assets/images/initial_sketch.png)
 
 ---
 
 ## Free-Body Diagrams
 
-![Overall Free-Body Diagram](../assets/images/OverallFBD.png)
+![Overall Free-Body Diagram](/Portfolio/assets/images/OverallFBD.png)
 
-![Pin Free-Body Diagram 1](../assets/images/PinFBD1.png)
+![Pin Free-Body Diagram 1](/Portfolio/assets/images/PinFBD1.png)
 
-![Pin Free-Body Diagram 2](../assets/images/pinfbd2.png)
+![Pin Free-Body Diagram 2](/Portfolio/assets/images/pinfbd2.png)
 
 
 ## Complete member-force analysis
 
 ![Member Force Analysis 1](/Portfolio/assets/images/MemberForceAnalysis1.png)
-![Member Force Analysis 2](../assets/images/MemberForceAnalysis2.png)
+![Member Force Analysis 2](/Portfolio/assets/images/MemberForceAnalysis2.png)
 
 ![Member Force Analysis 12](../assets/images/MemberForceAnalysis12png.png)
 
 ---
 ## Material and cross-section selection justification with stress analysis
 
-![Material and Cross Section 1](<../assets/images/Material and cross section.png>)
+![Material and Cross Section 1](</Portfolio/assets/images/Material and cross section.png>)
 
-![Material and Cross Section 2](<../assets/images/Material and cross section2.png>)
+![Material and Cross Section 2](</Portfolio/assets/images/Material and cross section2.png>)
 
-![Material and Cross Section 3](<../assets/images/Material and cross section3.png>)
+![Material and Cross Section 3](</Portfolio/assets/images/Material and cross section3.png>)
 
 ---
 
 ## Vertical deflection calculation
 
-![Vertical Deflection](<../assets/images/Vertical Deflection.png>)
+![Vertical Deflection](</Portfolio/assets/images/Vertical Deflection.png>)
 ---
 
 ## Total structural mass calculation
